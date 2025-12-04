@@ -1,0 +1,147 @@
+/* ============================================
+   3D SCROLL ANIMATION ENHANCEMENTS
+   ============================================ */
+
+/* Override scroll animations with 3D transforms */
+.scroll-fade {
+    transform: perspective(1200px) translateZ(-60px) !important;
+}
+
+.scroll-fade.visible {
+    transform: perspective(1200px) translateZ(0) !important;
+}
+
+.scroll-slide-up {
+    transform: perspective(1200px) translateY(60px) rotateX(12deg) !important;
+}
+
+.scroll-slide-up.visible {
+    transform: perspective(1200px) translateY(0) rotateX(0deg) !important;
+}
+
+.scroll-pop {
+    transform: perspective(1200px) scale(0.88) translateY(40px) rotateY(-8deg) !important;
+}
+
+.scroll-pop.visible {
+    transform: perspective(1200px) scale(1) translateY(0) rotateY(0deg) !important;
+}
+
+/* Enhanced 3D card effects */
+.skill-card,
+.project-card,
+.repo-card {
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.skill-card:hover {
+    transform: perspective(1000px) translateY(-8px) rotateX(5deg) scale(1.02) !important;
+}
+
+.project-card:hover {
+    transform: perspective(1000px) translateY(-10px) rotateX(3deg) rotateY(2deg) scale(1.02) !important;
+}
+
+.repo-card:hover {
+    transform: perspective(1000px) translateY(-6px) rotateX(4deg) scale(1.01) !important;
+}
+
+/* 3D button effects */
+.btn {
+    transform-style: preserve-3d;
+    perspective: 800px;
+}
+
+.btn:hover {
+    transform: perspective(800px) translateY(-3px) rotateX(5deg) scale(1.05) !important;
+}
+
+/* Social icons 3D effect */
+.social-icon:hover {
+    transform: perspective(600px) translateY(-6px) rotateZ(10deg) scale(1.1) !important;
+}
+
+/* Portrait 3D hover effect */
+.portrait {
+    transition: all 0.4s ease;
+    transform-style: preserve-3d;
+}
+
+.portrait:hover {
+    transform: perspective(800px) rotateY(10deg) scale(1.05);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.3);
+}
+
+/* Badge 3D effects */
+.badge {
+    transform-style: preserve-3d;
+    transition: all 0.3s ease;
+}
+
+.badge:hover {
+    transform: perspective(600px) translateY(-3px) rotateX(8deg) scale(1.05);
+    box-shadow: 0 8px 16px -4px rgba(37, 99, 235, 0.3);
+}
+
+/* Contact item 3D slide */
+.contact-item:hover {
+    transform: perspective(1000px) translateX(12px) rotateY(-3deg) !important;
+}
+
+/* Section 3D depth on scroll */
+section {
+    transform-style: preserve-3d;
+}
+
+/* Parallax depth layers */
+.hero {
+    transform-style: preserve-3d;
+}
+
+.hero-content {
+    transform: translateZ(50px);
+}
+
+.hero-background {
+    transform: translateZ(-20px);
+}
+
+/* Skill icon 3D rotation on hover */
+.skill-icon {
+    transition: all 0.4s ease;
+    transform-style: preserve-3d;
+}
+
+.skill-card:hover .skill-icon {
+    transform: perspective(600px) rotateY(180deg) scale(1.1);
+}
+
+/* Tag 3D pop effect */
+.tag {
+    transition: all 0.2s ease;
+    transform-style: preserve-3d;
+}
+
+.tag:hover {
+    transform: perspective(400px) translateZ(10px) scale(1.1);
+    box-shadow: 0 6px 12px -3px rgba(37, 99, 235, 0.4);
+}
+
+/* Navbar 3D depth */
+.navbar {
+    transform-style: preserve-3d;
+    transform: translateZ(100px);
+}
+
+/* Footer 3D depth */
+.footer {
+    transform-style: preserve-3d;
+}
+
+/* Smooth 3D transitions for all interactive elements */
+* {
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    -webkit-font-smoothing: antialiased;
+}
